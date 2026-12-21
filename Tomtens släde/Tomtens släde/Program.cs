@@ -74,9 +74,18 @@ class Program
         string val = Console.ReadLine();
         if (val == "2")
         {
-            int num = random.Next();
-            Console.WriteLine("Nu blir du halshuggen för att du sa det.");
-            Environment.Exit(67);
+            int num = random.Next(1, 11);
+
+            if(num < 10)
+            {
+                Console.WriteLine("Nu blir du halshuggen för att du sa det.");
+                Environment.Exit(67);
+            }
+            else
+            {
+                Console.WriteLine("Tomten: 67");
+            }
+            
         }
     }
 
