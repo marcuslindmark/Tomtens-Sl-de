@@ -73,7 +73,8 @@ class Program
         string val = Console.ReadLine();
         if (val == "2")
         {
-            Console.WriteLine("Nu får du inga julklappar");
+            Console.WriteLine("Nu blir du halshuggen för att du sa det.");
+            Environment.Exit(67);
         }
     }
 
