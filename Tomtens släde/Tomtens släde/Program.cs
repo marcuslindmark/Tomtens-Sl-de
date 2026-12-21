@@ -84,8 +84,19 @@ class Program
             else
             {
                 Console.WriteLine("Tomten: 67");
+                Console.WriteLine("Döda Tomten? 1. Ja .2 Nej.");
+
+                string val2 = Console.ReadLine();
+                if (val2 == "1")
+                {
+                    Console.WriteLine("Du Dödar Tomten");
+                }
+                else if (val2 ==  "2")
+                {
+                    Console.WriteLine("Tomten Får en hjärtattack och brinner up");
+                }
+
             }
-            
         }
     }
 
@@ -117,6 +128,7 @@ class Program
     {
         Console.WriteLine("\nDu går in i Pepparkakshuset.");
         Console.WriteLine("En mystisk doft av kanel fyller rummet.");
+
 
         // TODO: Skapa en gåta som spelaren måste lösa.
         // TODO: Ge spelaren en belöning vid rätt svar.
