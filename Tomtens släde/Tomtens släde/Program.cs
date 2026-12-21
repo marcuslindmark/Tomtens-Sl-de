@@ -70,7 +70,7 @@ class Program
         Console.WriteLine("'Ho ho ho, finns det några snälla barn här?'");
         Console.WriteLine(
            "Vad vill du säga till tomten:\n" +
-            "1. Sitta i hans knä\n 2. Säg 67");
+            "1. Sitta i hans knä\n 2. Säg #Censured#");
         string val = Console.ReadLine();
         if (val == "2")
         {
@@ -79,11 +79,11 @@ class Program
             if(num < 10)
             {
                 Console.WriteLine("Nu blir du halshuggen för att du sa det.");
-                Environment.Exit(67);
+                Environment.Exit(0);
             }
             else
             {
-                Console.WriteLine("Tomten: 67");
+                Console.WriteLine("Tomten: #Censured#");
                 Console.WriteLine("Döda Tomten? 1. Ja .2 Nej.");
 
                 string val2 = Console.ReadLine();
@@ -137,7 +137,8 @@ class Program
                 Console.WriteLine("Du äter pepparkakshuset.");
                 break;
             case "2":
-                Console.WriteLine("Ditt monster...");
+                Console.WriteLine("Du är mätt, ditt monster...");
+                Console.WriteLine("Tomten kommer");
                 break;
         }
 
