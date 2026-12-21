@@ -65,6 +65,14 @@ class Program
         }
     }
 
+    static void Tomtedialog()
+    {
+        Console.WriteLine(
+           "Vad vil du säga till tomten:\n" +
+            "");
+        Console.ReadLine();
+    }
+
     // Metod som hanterar besöket i Tomtebyn
     static void Tomtebyn()
     {
@@ -77,10 +85,12 @@ class Program
         {
             case "1":
                 Console.WriteLine("'Ho ho ho, finns det några snälla barn här?'");
+                Tomtedialog();
                 break;
             case "2":
+
                 return;
-               
+            
         }
         Console.ReadKey(true);
         // TODO: Lägg till dialoger, ledtrådar och val.
