@@ -125,9 +125,12 @@ class Program
 
     // Metod som hanterar besöket i Pepparkakshuset
     static void Pepparkakshuset()
+
     {
         Console.WriteLine("\nDu går in i Pepparkakshuset.");
         Console.WriteLine("En mystisk doft av kanel fyller rummet.");
+        Console.WriteLine("1. äta pepparkakor");
+
 
 
         // TODO: Skapa en gåta som spelaren måste lösa.
