@@ -68,9 +68,13 @@ class Program
     static void Tomtedialog()
     {
         Console.WriteLine(
-           "Vad vil du säga till tomten:\n" +
-            "");
-        Console.ReadLine();
+           "Vad vill du säga till tomten:\n" +
+            "1. Sitta i hans knä\n 2. Säg 67");
+        string val = Console.ReadLine();
+        if (val == "2")
+        {
+            Console.WriteLine("Nu får du inga julklappar");
+        }
     }
 
     // Metod som hanterar besöket i Tomtebyn
