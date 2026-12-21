@@ -129,8 +129,17 @@ class Program
     {
         Console.WriteLine("\nDu går in i Pepparkakshuset.");
         Console.WriteLine("En mystisk doft av kanel fyller rummet.");
-        Console.WriteLine("1. äta pepparkakor");
-
+        Console.WriteLine("1. äta pepparkakor\n2. ät pepparkaksgubbarna");
+        string val = Console.ReadLine() ?? "";
+        switch(val)
+        {
+            case "1":
+                Console.WriteLine("Du äter pepparkakshuset.");
+                break;
+            case "2":
+                Console.WriteLine("Ditt monster...");
+                break;
+        }
 
 
         // TODO: Skapa en gåta som spelaren måste lösa.
