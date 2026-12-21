@@ -51,6 +51,7 @@ class Program
                     Console.WriteLine("Ogiltigt val!");
                     break;
             }
+
         }
 
         // Undersök hur spelet avslutades
@@ -70,6 +71,18 @@ class Program
         Console.WriteLine("\nDu befinner dig i Tomtebyn.");
         Console.WriteLine("Tomten går oroligt fram och tillbaka.");
 
+        Console.WriteLine("1. Gå fram till tomten\n2. Gå tillbaka");
+        string val = Console.ReadLine() ?? "";
+        switch (val)
+        {
+            case "1":
+                Console.WriteLine("'Ho ho ho, finns det några snälla barn här?'");
+                break;
+            case "2":
+                return;
+               
+        }
+        Console.ReadKey(true);
         // TODO: Lägg till dialoger, ledtrådar och val.
     }
 
