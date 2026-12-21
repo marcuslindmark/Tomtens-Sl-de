@@ -1,0 +1,87 @@
+﻿using System;
+
+class Program
+{
+    static void Main()
+    {
+        // Variabler som håller reda på spelets tillstånd
+        bool spelar = true;
+        bool harSladen = false;
+
+        // Presentera spelets berättelse
+        Console.WriteLine("=== JAKTEN PÅ TOMTENS FÖRSVUNNA SLÄDE ===");
+        Console.WriteLine("En mystisk skurk har stulit tomtens släde!");
+        Console.WriteLine("Ditt uppdrag är att hitta den och rädda julen.");
+
+        Console.Write("Vad heter din tomtenisse? ");
+        string namn = Console.ReadLine() ?? "";
+
+        Console.WriteLine("Lycka till, " + namn + "!");
+
+        // Spelets huvudloop körs tills spelaren avslutar
+        // spelet eller hittar tomtens släde.
+        while (spelar && !harSladen)
+        {
+            Console.WriteLine("\nVart vill du gå?");
+            Console.WriteLine("1. Tomtebyn");
+            Console.WriteLine("2. Pepparkakshuset");
+
+            // Lägg till fler platser här
+
+            Console.WriteLine("0. Avsluta spelet");
+
+            string val = Console.ReadLine() ?? "";
+
+            // Anropa olika metoder beroende på spelarens val
+            switch (val)
+            {
+                case "1":
+                    Tomtebyn();
+                    break;
+
+                case "2":
+                    Pepparkakshuset();
+                    break;
+
+                case "0":
+                    spelar = false;
+                    break;
+
+                default:
+                    Console.WriteLine("Ogiltigt val!");
+                    break;
+            }
+        }
+
+        // Undersök hur spelet avslutades
+        if (harSladen)
+        {
+            Console.WriteLine("Grattis! Du har räddat julen!");
+        }
+        else
+        {
+            Console.WriteLine("Spelet är avslutat.");
+        }
+    }
+
+    // Metod som hanterar besöket i Tomtebyn
+    static void Tomtebyn()
+    {
+        Console.WriteLine("\nDu befinner dig i Tomtebyn.");
+        Console.WriteLine("Tomten går oroligt fram och tillbaka.");
+
+        // TODO: Lägg till dialoger, ledtrådar och val.
+    }
+
+    // Metod som hanterar besöket i Pepparkakshuset
+    static void Pepparkakshuset()
+    {
+        Console.WriteLine("\nDu går in i Pepparkakshuset.");
+        Console.WriteLine("En mystisk doft av kanel fyller rummet.");
+
+        // TODO: Skapa en gåta som spelaren måste lösa.
+        // TODO: Ge spelaren en belöning vid rätt svar.
+    }
+
+    // Skapa fler statiska metoder för spelets olika platser.
+}
