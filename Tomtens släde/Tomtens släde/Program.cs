@@ -64,15 +64,17 @@ class Program
             Console.WriteLine("Spelet är avslutat.");
         }
     }
-
+    static Random random = new Random();
     static void Tomtedialog()
     {
+        Console.WriteLine("'Ho ho ho, finns det några snälla barn här?'");
         Console.WriteLine(
            "Vad vill du säga till tomten:\n" +
             "1. Sitta i hans knä\n 2. Säg 67");
         string val = Console.ReadLine();
         if (val == "2")
         {
+            int num = random.Next();
             Console.WriteLine("Nu blir du halshuggen för att du sa det.");
             Environment.Exit(67);
         }
@@ -89,7 +91,7 @@ class Program
         switch (val)
         {
             case "1":
-                Console.WriteLine("'Ho ho ho, finns det några snälla barn här?'");
+                
                 Tomtedialog();
                 break;
             case "2":
